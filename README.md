@@ -1,4 +1,4 @@
-# Emotion Recognition System
+# AI Based Emotion Recognition System
 
 An AI-powered facial emotion recognition application built with Python, DeepFace, and Streamlit. The system analyzes facial images to identify human emotions and provides personalized Shayari and music recommendations based on the detected emotion.
 
