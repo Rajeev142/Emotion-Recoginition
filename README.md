@@ -70,7 +70,7 @@ Follow these steps to run the application on your local machine.
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/Rajeev14/Emotion-Recoginition.git
+git clone https://github.com/Rajeev142/Emotion-Recoginition.git
 ```
 
 ### 2. Navigate to the Project Directory
