@@ -160,7 +160,7 @@ All dependencies are listed in `requirements.txt`.
 
 ## Repository
 
-GitHub: https://github.com/Rajeev142/Emotion-Recoginition
+GitHub: https://github.com/Rajeev14/Emotion-Recoginition
 
 ## License
 
